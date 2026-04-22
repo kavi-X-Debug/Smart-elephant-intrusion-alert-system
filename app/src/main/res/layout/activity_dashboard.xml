@@ -1,0 +1,316 @@
+<!-- FILE: app/src/main/res/layout/activity_dashboard.xml -->
+<!-- Smart Elephant Intrusion Alert and Prediction System -->
+<!-- Dashboard screen layout — shows active intrusion alerts in real-time -->
+<!-- Summary card, status indicator, RecyclerView, and bottom navigation -->
+
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A1628"
+    tools:context=".DashboardActivity">
+
+    <!-- ================================================================== -->
+    <!-- Material Toolbar — app title bar with forest green background     -->
+    <!-- ================================================================== -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar_dashboard"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1B5E20"
+        android:elevation="4dp"
+        app:titleTextColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- ================================================================== -->
+    <!-- Scrollable content area between toolbar and bottom navigation      -->
+    <!-- ================================================================== -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_dashboard"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <!-- ========================================================== -->
+            <!-- Status indicator bar — shows system monitoring status      -->
+            <!-- Red = ALERT ACTIVE, Orange = MONITORING, Green = ALL CLEAR -->
+            <!-- ========================================================== -->
+            <LinearLayout
+                android:id="@+id/layout_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="12dp"
+                android:background="#0D1F38">
+
+                <!-- Status indicator dot — colored based on alert status -->
+                <View
+                    android:id="@+id/view_status_indicator"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:background="@drawable/status_dot" />
+
+                <!-- Status text — "ALERT ACTIVE" / "MONITORING" / "ALL CLEAR" -->
+                <TextView
+                    android:id="@+id/tv_status_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="✓ ALL CLEAR"
+                    android:textColor="#44BB44"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.08"
+                    android:layout_marginStart="10dp" />
+
+                <!-- Auto-refresh indicator -->
+                <TextView
+                    android:id="@+id/tv_auto_refresh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⟳ Auto-refresh: 30s"
+                    android:textColor="#50FFFFFF"
+                    android:textSize="11sp" />
+
+            </LinearLayout>
+
+            <!-- ========================================================== -->
+            <!-- Summary card — shows active alert count and highest        -->
+            <!-- severity zone at a glance for the farmer                   -->
+            <!-- ========================================================== -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_summary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="#0F2040"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="6dp"
+                app:strokeColor="#1A3A5C"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Summary card title -->
+                    <TextView
+                        android:id="@+id/tv_summary_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📊 Alert Summary"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif-medium"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Row: Active Alerts count and Highest Severity -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:baselineAligned="false">
+
+                        <!-- Left column: Active Alerts count -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center">
+
+                            <TextView
+                                android:id="@+id/tv_active_count_label"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Active Alerts"
+                                android:textColor="#80FFFFFF"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/tv_active_count"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0"
+                                android:textColor="#4CAF50"
+                                android:textSize="42sp"
+                                android:textStyle="bold"
+                                android:fontFamily="sans-serif-condensed"
+                                android:layout_marginTop="4dp" />
+
+                        </LinearLayout>
+
+                        <!-- Divider line between columns -->
+                        <View
+                            android:layout_width="1dp"
+                            android:layout_height="match_parent"
+                            android:background="#1A3A5C"
+                            android:layout_marginVertical="4dp" />
+
+                        <!-- Right column: Highest Severity zone -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center">
+
+                            <TextView
+                                android:id="@+id/tv_severity_label"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Highest Severity"
+                                android:textColor="#80FFFFFF"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/tv_highest_severity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="All Clear"
+                                android:textColor="#44BB44"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginTop="8dp" />
+
+                            <TextView
+                                android:id="@+id/tv_highest_zone"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="No active zones"
+                                android:textColor="#80FFFFFF"
+                                android:textSize="13sp"
+                                android:layout_marginTop="4dp" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Last updated timestamp -->
+                    <TextView
+                        android:id="@+id/tv_last_updated"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Updated: --:--:--"
+                        android:textColor="#40FFFFFF"
+                        android:textSize="11sp"
+                        android:layout_marginTop="12dp"
+                        android:layout_gravity="end" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ========================================================== -->
+            <!-- Section header — "Active Alerts"                           -->
+            <!-- ========================================================== -->
+            <TextView
+                android:id="@+id/tv_section_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔔 Active Alerts"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:paddingHorizontal="20dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="8dp" />
+
+            <!-- ========================================================== -->
+            <!-- RecyclerView — displays the list of active intrusion       -->
+            <!-- alerts with severity color coding and zone information     -->
+            <!-- ========================================================== -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_active_alerts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipToPadding="false"
+                android:paddingHorizontal="16dp"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_alert" />
+
+            <!-- ========================================================== -->
+            <!-- Empty state — shown when there are no active alerts        -->
+            <!-- Reassures the farmer that the system is monitoring         -->
+            <!-- ========================================================== -->
+            <TextView
+                android:id="@+id/tv_empty_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🛡️ No active alerts\n\nAll zones are currently safe.\nThe system is continuously monitoring\nfor elephant intrusions."
+                android:textColor="#60FFFFFF"
+                android:textSize="15sp"
+                android:textAlignment="center"
+                android:lineSpacingExtra="6dp"
+                android:paddingVertical="48dp"
+                android:paddingHorizontal="32dp"
+                android:visibility="visible" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- ================================================================== -->
+    <!-- Loading overlay — shown during initial data load                   -->
+    <!-- ================================================================== -->
+    <FrameLayout
+        android:id="@+id/progress_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#CC0A1628"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_dashboard"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation">
+
+        <ProgressBar
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="#4CAF50" />
+
+    </FrameLayout>
+
+    <!-- ================================================================== -->
+    <!-- Bottom Navigation Bar — Dashboard / Alert History / Profile        -->
+    <!-- Forest green background, white icons, fixed at the bottom          -->
+    <!-- ================================================================== -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0F2040"
+        app:itemIconTint="@color/bottom_nav_color"
+        app:itemTextColor="@color/bottom_nav_color"
+        app:itemActiveIndicatorStyle="@style/BottomNavIndicator"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

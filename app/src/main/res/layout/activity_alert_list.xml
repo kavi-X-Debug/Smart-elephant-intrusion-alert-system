@@ -1,0 +1,212 @@
+<!-- FILE: app/src/main/res/layout/activity_alert_list.xml -->
+<!-- Smart Elephant Intrusion Alert and Prediction System -->
+<!-- Alert History screen layout — full intrusion event list with severity -->
+<!-- filter spinner, pull-to-refresh, event count, and bottom navigation -->
+
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A1628"
+    tools:context=".AlertListActivity">
+
+    <!-- ================================================================== -->
+    <!-- Material Toolbar — "Alert History" with back arrow                 -->
+    <!-- ================================================================== -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar_alert_list"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1B5E20"
+        android:elevation="4dp"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIconTint="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- ================================================================== -->
+    <!-- Filter bar — Severity filter spinner and event count display       -->
+    <!-- ================================================================== -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_filter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="#0F2040"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="4dp"
+        app:strokeColor="#1A3A5C"
+        app:strokeWidth="1dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_alert_list"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Filter row: Label + Spinner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Filter icon and label -->
+                <TextView
+                    android:id="@+id/tv_filter_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔍 Filter by Severity:"
+                    android:textColor="#B0FFFFFF"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-medium" />
+
+                <!-- Spacer -->
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <!-- ====================================================== -->
+                <!-- Severity filter Spinner                                -->
+                <!-- Options: All / HIGH / MEDIUM / LOW                     -->
+                <!-- Filters the RecyclerView list in real-time             -->
+                <!-- ====================================================== -->
+                <Spinner
+                    android:id="@+id/spinner_filter"
+                    android:layout_width="140dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/spinner_bg"
+                    android:popupBackground="#0F2040"
+                    android:paddingHorizontal="12dp"
+                    android:dropDownWidth="140dp" />
+
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#15FFFFFF"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Event count display -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tv_event_count_icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📊"
+                    android:textSize="14sp" />
+
+                <!-- Event count text (e.g., "15 events" or "5 of 15 events (HIGH)") -->
+                <TextView
+                    android:id="@+id/tv_event_count"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="0 events"
+                    android:textColor="#80FFFFFF"
+                    android:textSize="13sp"
+                    android:layout_marginStart="6dp" />
+
+                <!-- Pull-to-refresh hint -->
+                <TextView
+                    android:id="@+id/tv_refresh_hint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="↓ Pull to refresh"
+                    android:textColor="#40FFFFFF"
+                    android:textSize="11sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ================================================================== -->
+    <!-- SwipeRefreshLayout — wraps the RecyclerView for pull-to-refresh    -->
+    <!-- Farmer can swipe down to fetch latest events from the backend      -->
+    <!-- ================================================================== -->
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipe_refresh"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/card_filter"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation_alerts"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- ========================================================== -->
+            <!-- RecyclerView — displays the filtered list of intrusion     -->
+            <!-- events with severity badges and false alarm indicators     -->
+            <!-- ========================================================== -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_events"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingHorizontal="16dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                tools:listitem="@layout/item_alert" />
+
+            <!-- ========================================================== -->
+            <!-- Empty state — shown when no events match the current       -->
+            <!-- filter or when no events have been recorded yet            -->
+            <!-- ========================================================== -->
+            <TextView
+                android:id="@+id/tv_empty_state_history"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="📭 No intrusion events recorded yet.\n\nEvents will appear here as the\ngeophone sensors detect movement."
+                android:textColor="#60FFFFFF"
+                android:textSize="15sp"
+                android:textAlignment="center"
+                android:lineSpacingExtra="6dp"
+                android:paddingHorizontal="32dp"
+                android:visibility="visible" />
+
+        </FrameLayout>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <!-- ================================================================== -->
+    <!-- Bottom Navigation Bar — Dashboard / Alert History / Profile        -->
+    <!-- Alerts tab is pre-selected on this screen                          -->
+    <!-- ================================================================== -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation_alerts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0F2040"
+        app:itemIconTint="@color/bottom_nav_color"
+        app:itemTextColor="@color/bottom_nav_color"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

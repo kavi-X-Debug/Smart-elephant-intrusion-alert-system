@@ -1,0 +1,104 @@
+<!-- FILE: app/src/main/AndroidManifest.xml -->
+<!-- Smart Elephant Intrusion Alert and Prediction System -->
+<!-- Manifest declares all activities, services, permissions, and app configuration -->
+
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet permission — required for Retrofit API calls to Spring Boot backend -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Network state permission — check connectivity before making API requests -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- POST_NOTIFICATIONS permission — required on Android 13+ (API 33) for FCM push notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- VIBRATE permission — vibrate the phone when HIGH severity intrusion alert arrives -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ElephantAlert"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34">
+
+        <!-- ============================================================ -->
+        <!-- LoginActivity — entry point of the app (launcher activity)   -->
+        <!-- Firebase email/password authentication for farmers            -->
+        <!-- ============================================================ -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ============================================================ -->
+        <!-- DashboardActivity — main screen showing active intrusion     -->
+        <!-- alerts in real-time with auto-refresh every 30 seconds       -->
+        <!-- ============================================================ -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ============================================================ -->
+        <!-- AlertListActivity — full intrusion event history with        -->
+        <!-- severity filtering (ALL/HIGH/MEDIUM/LOW) and pull-to-refresh -->
+        <!-- ============================================================ -->
+        <activity
+            android:name=".AlertListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ============================================================ -->
+        <!-- ProfileActivity — shows logged-in farmer's details           -->
+        <!-- (email, display name) with logout functionality              -->
+        <!-- ============================================================ -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ============================================================ -->
+        <!-- MyFirebaseMessagingService — handles incoming FCM push       -->
+        <!-- notifications when backend detects HIGH severity intrusion   -->
+        <!-- events. Works even when the app is closed/backgrounded.     -->
+        <!-- ============================================================ -->
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- ============================================================ -->
+        <!-- FCM default notification channel and icon configuration      -->
+        <!-- Used when notification arrives while app is in background    -->
+        <!-- ============================================================ -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="elephant_alert_channel" />
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification" />
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/severity_high" />
+
+    </application>
+
+</manifest>

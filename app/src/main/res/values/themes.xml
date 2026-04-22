@@ -1,0 +1,39 @@
+<!-- FILE: app/src/main/res/values/themes.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main app theme — Material 3 dark theme with forest green accent -->
+    <style name="Theme.ElephantAlert" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand colors — deep forest green -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+
+        <!-- Secondary/accent color — alert green -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+
+        <!-- Background and surface -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/card_background</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        <!-- Error color for form validation -->
+        <item name="colorError">#FF5252</item>
+    </style>
+
+    <!-- Style for Bottom Navigation active indicator -->
+    <style name="BottomNavIndicator">
+        <item name="android:color">#1A4CAF50</item>
+    </style>
+
+</resources>
