@@ -1,7 +1,6 @@
-<!-- FILE: app/src/main/res/color/bottom_nav_color.xml -->
+<?xml version="1.0" encoding="utf-8"?>
 <!-- Color state list for bottom navigation items -->
 <!-- Selected items are green, unselected items are semi-transparent white -->
-<?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:color="#4CAF50" android:state_checked="true" />
     <item android:color="#60FFFFFF" android:state_checked="false" />

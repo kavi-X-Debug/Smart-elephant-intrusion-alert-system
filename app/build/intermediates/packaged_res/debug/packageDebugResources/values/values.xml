@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#4CAF50</color>
+    <color name="background">#0A1628</color>
+    <color name="border">#1A3A5C</color>
+    <color name="card_background">#0F2040</color>
+    <color name="divider">#15FFFFFF</color>
+    <color name="primary">#1B5E20</color>
+    <color name="primary_dark">#0D3B18</color>
+    <color name="primary_variant">#2E7D32</color>
+    <color name="severity_high">#FF4444</color>
+    <color name="severity_low">#44BB44</color>
+    <color name="severity_medium">#FF8800</color>
+    <color name="surface">#0F2040</color>
+    <color name="text_hint">#60FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0FFFFFF</color>
+    <string name="app_name">Elephant Alert</string>
+    <string name="gcm_defaultSenderId" translatable="false">636732254215</string>
+    <string name="google_api_key" translatable="false">AIzaSyCuy52D3IGcPSNXT4xXL_N_4GoCSdu0MXo</string>
+    <string name="google_app_id" translatable="false">1:636732254215:android:169bcc84fe97dcd7a922a2</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCuy52D3IGcPSNXT4xXL_N_4GoCSdu0MXo</string>
+    <string name="google_storage_bucket" translatable="false">hasthi-project.firebasestorage.app</string>
+    <string name="project_id" translatable="false">hasthi-project</string>
+    <style name="BottomNavIndicator">
+        <item name="android:color">#1A4CAF50</item>
+    </style>
+    <style name="Theme.ElephantAlert" parent="Theme.Material3.Dark.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/card_background</item>
+
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        
+        <item name="colorError">#FF5252</item>
+    </style>
+</resources>

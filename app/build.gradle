@@ -9,12 +9,12 @@ plugins {
 
 android {
     namespace 'com.elephantalert.app'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.elephantalert.app"
         minSdk 26
-        targetSdk 34
+        targetSdk 35
         versionCode 1
         versionName "1.0"
 
@@ -29,20 +29,23 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
 dependencies {
     // Firebase BOM — manages all Firebase library versions centrally
-    implementation platform('com.google.firebase:firebase-bom:32.7.0')
+    implementation platform('com.google.firebase:firebase-bom:34.12.0')
 
     // Firebase Authentication — email/password login for farmers
     implementation 'com.google.firebase:firebase-auth'
 
     // Firebase Cloud Messaging — push notifications for HIGH severity intrusion alerts
     implementation 'com.google.firebase:firebase-messaging'
+
+    // Firebase Analytics — required by Firebase setup
+    implementation 'com.google.firebase:firebase-analytics'
 
     // Retrofit2 — HTTP client for communicating with the Spring Boot backend REST API
     implementation 'com.squareup.retrofit2:retrofit:2.9.0'

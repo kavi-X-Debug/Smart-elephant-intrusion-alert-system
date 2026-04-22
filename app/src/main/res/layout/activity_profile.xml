@@ -1,9 +1,7 @@
-<!-- FILE: app/src/main/res/layout/activity_profile.xml -->
+<?xml version="1.0" encoding="utf-8"?>
 <!-- Smart Elephant Intrusion Alert and Prediction System -->
 <!-- Profile screen layout — farmer's details, app info, and logout button -->
 <!-- Dark navy theme with forest green accents -->
-
-<?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"

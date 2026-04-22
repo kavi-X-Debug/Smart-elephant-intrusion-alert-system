@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636732254215",
+    "project_id": "hasthi-project",
+    "storage_bucket": "hasthi-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636732254215:android:169bcc84fe97dcd7a922a2",
+        "android_client_info": {
+          "package_name": "com.elephantalert.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuy52D3IGcPSNXT4xXL_N_4GoCSdu0MXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

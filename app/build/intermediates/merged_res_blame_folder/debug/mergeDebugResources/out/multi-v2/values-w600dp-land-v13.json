@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.elephantalert.app-mergeDebugResources-47:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Kavishka\\.gradle\\caches\\9.0.0\\transforms\\c0e9c935a50be6a20ed79480aedd6a03\\transformed\\material-1.11.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}

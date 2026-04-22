@@ -1,9 +1,7 @@
-<!-- FILE: app/src/main/res/layout/activity_alert_list.xml -->
+<?xml version="1.0" encoding="utf-8"?>
 <!-- Smart Elephant Intrusion Alert and Prediction System -->
 <!-- Alert History screen layout — full intrusion event list with severity -->
 <!-- filter spinner, pull-to-refresh, event count, and bottom navigation -->
-
-<?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.elephantalert.app-mergeDebugResources-43:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Kavishka\\.gradle\\caches\\9.0.0\\transforms\\eebd684389cbff5a87b4913b32fcba14\\transformed\\material-1.11.0\\res\\values-h320dp-port-v13\\values-h320dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "63",
+                        "endOffsets": "114"
+                    }
+                }
+            ]
+        }
+    ]
+}

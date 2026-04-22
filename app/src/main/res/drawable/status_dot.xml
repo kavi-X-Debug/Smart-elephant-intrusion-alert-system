@@ -1,6 +1,5 @@
-<!-- FILE: app/src/main/res/drawable/status_dot.xml -->
-<!-- Circular status indicator dot used on the Dashboard -->
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Circular status indicator dot used on the Dashboard -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="oval">
     <solid android:color="#44BB44" />

@@ -1,10 +1,8 @@
-<!-- FILE: app/src/main/res/layout/activity_login.xml -->
+<?xml version="1.0" encoding="utf-8"?>
 <!-- Smart Elephant Intrusion Alert and Prediction System -->
 <!-- Login screen layout — Firebase email/password authentication for farmers -->
 <!-- Uses Material Design 3 components: TextInputLayout, MaterialButton -->
 <!-- Dark navy background with forest green accent — designed for outdoor visibility -->
-
-<?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"

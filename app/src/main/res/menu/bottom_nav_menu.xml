@@ -1,6 +1,5 @@
-<!-- FILE: app/src/main/res/menu/bottom_nav_menu.xml -->
-<!-- Bottom navigation menu items: Dashboard, Alert History, Profile -->
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation menu items: Dashboard, Alert History, Profile -->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item

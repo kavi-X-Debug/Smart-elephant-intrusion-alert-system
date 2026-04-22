@@ -1,7 +1,6 @@
-<!-- FILE: app/src/main/res/drawable/spinner_bg.xml -->
+<?xml version="1.0" encoding="utf-8"?>
 <!-- Background drawable for the severity filter Spinner -->
 <!-- Rounded rectangle with dark background and green border -->
-<?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
     <solid android:color="#1A3050" />

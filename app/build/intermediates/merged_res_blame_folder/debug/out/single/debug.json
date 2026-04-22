@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_ic_notification.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/color_bottom_nav_color.xml.flat",
+        "source": "com.elephantalert.app-main-47:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_verified_badge_bg.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/verified_badge_bg.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/layout_item_alert.xml.flat",
+        "source": "com.elephantalert.app-main-47:/layout/item_alert.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_spinner_bg.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/spinner_bg.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.elephantalert.app-main-47:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/layout_activity_profile.xml.flat",
+        "source": "com.elephantalert.app-main-47:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_status_dot.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/status_dot.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/layout_activity_dashboard.xml.flat",
+        "source": "com.elephantalert.app-main-47:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_login_gradient_bg.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/login_gradient_bg.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_avatar_ring.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/avatar_ring.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/layout_activity_alert_list.xml.flat",
+        "source": "com.elephantalert.app-main-47:/layout/activity_alert_list.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/layout_activity_login.xml.flat",
+        "source": "com.elephantalert.app-main-47:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-merged_res-45:/drawable_false_alarm_badge_bg.xml.flat",
+        "source": "com.elephantalert.app-main-47:/drawable/false_alarm_badge_bg.xml"
+    }
+]
