@@ -4,13 +4,13 @@
             "outputFile": "com.elephantalert.app-mergeDebugResources-47:/values-az/values-az.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Kavishka\\.gradle\\caches\\9.0.0\\transforms\\30f29fee95b3b0676e6a0807559acf67\\transformed\\play-services-base-18.5.0\\res\\values-az\\values.xml",
+                    "source": "C:\\Users\\Kavishka\\.gradle\\caches\\9.0.0\\transforms\\2a4d83a8f5086a80389256cd2d648e55\\transformed\\play-services-base-18.9.0\\res\\values-az\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
-                        "startOffsets": "193,298,449,578,684,826,955,1071,1173,1335,1441,1586,1719,1859,2011,2071,2132",
+                        "startOffsets": "216,321,472,601,707,849,978,1094,1196,1358,1464,1609,1742,1882,2034,2094,2155",
                         "endColumns": "104,150,128,105,141,128,115,101,161,105,144,132,139,151,59,60,76",
-                        "endOffsets": "297,448,577,683,825,954,1070,1172,1334,1440,1585,1718,1858,2010,2070,2131,2208"
+                        "endOffsets": "320,471,600,706,848,977,1093,1195,1357,1463,1608,1741,1881,2033,2093,2154,2231"
                     },
                     "to": {
                         "startLines": "50,51,52,53,54,55,56,57,59,60,61,62,63,64,65,66,67",

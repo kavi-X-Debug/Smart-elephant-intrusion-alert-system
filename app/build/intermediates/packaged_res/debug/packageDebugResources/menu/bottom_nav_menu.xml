@@ -8,6 +8,11 @@
         android:title="Dashboard" />
 
     <item
+        android:id="@+id/nav_heatmap"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="Heatmap" />
+
+    <item
         android:id="@+id/nav_alerts"
         android:icon="@android:drawable/ic_menu_agenda"
         android:title="Alerts" />

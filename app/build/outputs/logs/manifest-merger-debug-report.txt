@@ -1,12 +1,13 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-102:12
-INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-102:12
-INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-102:12
-INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-102:12
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-111:12
+INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-111:12
+INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-111:12
+INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:4:1-111:12
 MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:17:1-75:12
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:17:1-66:12
 MERGED from [com.google.firebase:firebase-analytics:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\20c59101f30521396518756e08d137c2\transformed\firebase-analytics-23.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:2:1-26:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\c0e9c935a50be6a20ed79480aedd6a03\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\403f69626574abc1c2b18034683971d9\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\b08eb4dd27223f53f1f9cabdff632b35\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
@@ -26,16 +27,14 @@ MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\Kavishka\.gradle\
 MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a4dc00e83fc9e8375ca613f283d1aae3\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:2:1-24:12
 MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:15:1-41:12
-MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:2:1-10:12
-MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:2:1-13:12
-MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:17:1-32:12
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
-MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
-MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:17:1-30:12
-MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:2:1-9:12
-MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
 MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3b195e4bf26deee93731f242640952df\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\f8e63636d59bba6f8ee94832b61c157a\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bbbf6cce0e0e15e8044b8feedeaed7c2\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:2:1-13:12
 MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\48470788d4132525070c8d5b31cc3e53\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\92e816dd42422065e4c14d50b5636100\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:17:1-28:12
 MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\9ae3daf167b99ff170cb6af2ea9c12e5\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
@@ -43,6 +42,7 @@ MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Use
 MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\07e582aa39a8b38749d555e88348a609\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1a61bfecb75ccaaf71cce4ec491ddb6a\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\766317a4830be45ea8497b1bfcc8fa02\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\e0bdc795cada470e021b1c47e25fecdb\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.loader:loader:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1b8e9fef5228a560915a932bfa412133\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\32552f8f17db81abc3af29a8a93151af\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
@@ -55,9 +55,11 @@ MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\Kavishka\.gr
 MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\b1edac0fa9d5c33496b1692a1cf0c45a\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4acd425fbd9ff107321f82684e957317\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.firebase:firebase-installations-interop:17.3.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\8b82c4a6ecb801e706d2ba21d36d5be4\transformed\firebase-installations-interop-17.3.0\AndroidManifest.xml:15:1-19:12
-MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bbbf6cce0e0e15e8044b8feedeaed7c2\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\962bb3375c45a80856b20b09ef103685\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:2:1-9:12
 MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0b39123de7aa99a35dc8badcc175cc14\transformed\play-services-basement-18.9.0\AndroidManifest.xml:16:1-26:12
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\b8817dabf0df8235263cfef1b55a10fa\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.8.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\80f11111acde82d136f151de696e8cf0\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
@@ -76,6 +78,7 @@ MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kavishk
 MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\81a16aaa73d2792438ead224c077e695\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:15:1-37:12
 MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d8f144a68fd7679e6452b7e10ac87db0\transformed\firebase-encoders-json-18.0.0\AndroidManifest.xml:15:1-23:12
 MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\ed54d8e3000c9fd2a2e867d3e4f11c66\transformed\transport-runtime-3.1.9\AndroidManifest.xml:15:1-41:12
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1c4596a62800f718932118b867634018\transformed\grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
 MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\203e79cacbf704ce8a54597dc28b6b74\transformed\firebase-components-19.0.0\AndroidManifest.xml:15:1-20:12
 MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\62db09f35f57d2e00fce5a2772fa8214\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\66c1211a44fc79e5f4ed232d0afb999b\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
@@ -91,6 +94,7 @@ MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Kavishka\.gradle
 MERGED from [androidx.print:print:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1d28fb9169dc3df935df44492b1719d7\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bc81b6c204c630d768cb1836c7ec45e8\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3ddf395a874315c5f118c643ec91f0e0\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a402ce8a1d853439d2cdcda2d12798b8\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\914e2ae7fa07db2c6dcc10f2d08b739c\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
 	package
 		INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml
@@ -106,6 +110,8 @@ uses-permission#android.permission.INTERNET
 ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:8:5-67
 MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
 MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:11:5-67
 MERGED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\fe2b119fe6aa33eb700d6b5ecc39009e\transformed\play-services-measurement-23.2.0\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\fe2b119fe6aa33eb700d6b5ecc39009e\transformed\play-services-measurement-23.2.0\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\14d6164ca37fab4c51c1cfd3f2322e89\transformed\play-services-measurement-api-23.2.0\AndroidManifest.xml:22:5-67
@@ -114,10 +120,10 @@ MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Kavishka\.g
 MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\67dc388bfae4fd249dea48846fec2989\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:8:5-67
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:8:5-67
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:8:5-67
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:8:5-67
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:8:5-67
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:23:5-67
 MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\81a16aaa73d2792438ead224c077e695\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:25:5-67
@@ -130,6 +136,8 @@ MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle
 MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:5-79
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:22:5-79
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:10:5-79
 MERGED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\fe2b119fe6aa33eb700d6b5ecc39009e\transformed\play-services-measurement-23.2.0\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\fe2b119fe6aa33eb700d6b5ecc39009e\transformed\play-services-measurement-23.2.0\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\14d6164ca37fab4c51c1cfd3f2322e89\transformed\play-services-measurement-api-23.2.0\AndroidManifest.xml:23:5-79
@@ -138,16 +146,18 @@ MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Kavishka\.g
 MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\67dc388bfae4fd249dea48846fec2989\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:7:5-79
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:7:5-79
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:7:5-79
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:7:5-79
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:7:5-79
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\81a16aaa73d2792438ead224c077e695\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\81a16aaa73d2792438ead224c077e695\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:24:5-79
 MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\ed54d8e3000c9fd2a2e867d3e4f11c66\transformed\transport-runtime-3.1.9\AndroidManifest.xml:22:5-79
 MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\ed54d8e3000c9fd2a2e867d3e4f11c66\transformed\transport-runtime-3.1.9\AndroidManifest.xml:22:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1c4596a62800f718932118b867634018\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1c4596a62800f718932118b867634018\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
 	android:name
 		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:11:22-76
 uses-permission#android.permission.POST_NOTIFICATIONS
@@ -161,14 +171,16 @@ ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManife
 	android:name
 		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:17:22-63
 application
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:19:5-100:19
-INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:19:5-100:19
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:19:5-109:19
+INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:19:5-109:19
 MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
 MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:28:5-64:19
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:28:5-64:19
 MERGED from [com.google.firebase:firebase-analytics:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\20c59101f30521396518756e08d137c2\transformed\firebase-analytics-23.2.0\AndroidManifest.xml:7:5-20
 MERGED from [com.google.firebase:firebase-analytics:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\20c59101f30521396518756e08d137c2\transformed\firebase-analytics-23.2.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:13:5-24:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\c0e9c935a50be6a20ed79480aedd6a03\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\c0e9c935a50be6a20ed79480aedd6a03\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\b08eb4dd27223f53f1f9cabdff632b35\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -191,32 +203,32 @@ MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishk
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:11:5-22:19
 MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
 MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
-MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:7:5-8:19
-MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:7:5-8:19
-MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
-MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
-MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:29:5-30:19
-MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:29:5-30:19
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
-MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
-MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
-MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
 MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3b195e4bf26deee93731f242640952df\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
 MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3b195e4bf26deee93731f242640952df\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:7:5-8:19
 MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\92e816dd42422065e4c14d50b5636100\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\92e816dd42422065e4c14d50b5636100\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
 MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\901bbacf3d1a84284ed57bfbf8607273\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\901bbacf3d1a84284ed57bfbf8607273\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a4a8861eb12bfa691ac37433f4e3d0b3\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a4a8861eb12bfa691ac37433f4e3d0b3\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
 MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\962bb3375c45a80856b20b09ef103685\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:5:5-20
 MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\962bb3375c45a80856b20b09ef103685\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:7:5-20
 MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0b39123de7aa99a35dc8badcc175cc14\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
 MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0b39123de7aa99a35dc8badcc175cc14\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
 MERGED from [androidx.core:core:1.12.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4ea00f65bc8566f1540eb1e656611a0f\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
@@ -299,36 +311,44 @@ ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManife
 		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:68:13-37
 	android:name
 		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:67:13-44
-service#com.elephantalert.app.MyFirebaseMessagingService
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:76:9-82:19
+activity#com.elephantalert.app.HeatmapActivity
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:75:9-78:52
+	android:screenOrientation
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:78:13-49
 	android:exported
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:78:13-37
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:77:13-37
 	android:name
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:77:13-55
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:76:13-44
+service#com.elephantalert.app.MyFirebaseMessagingService
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:85:9-91:19
+	android:exported
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:87:13-37
+	android:name
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:86:13-55
 intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:79:13-81:29
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:88:13-90:29
 action#com.google.firebase.MESSAGING_EVENT
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:80:17-78
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:89:17-78
 	android:name
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:80:25-75
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:89:25-75
 meta-data#com.google.firebase.messaging.default_notification_channel_id
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:88:9-90:54
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:97:9-99:54
 	android:value
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:90:13-51
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:99:13-51
 	android:name
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:89:13-89
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:98:13-89
 meta-data#com.google.firebase.messaging.default_notification_icon
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:92:9-94:60
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:101:9-103:60
 	android:resource
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:94:13-57
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:103:13-57
 	android:name
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:93:13-83
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:102:13-83
 meta-data#com.google.firebase.messaging.default_notification_color
-ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:96:9-98:55
+ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:105:9-107:55
 	android:resource
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:98:13-52
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:107:13-52
 	android:name
-		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:97:13-84
+		ADDED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml:106:13-84
 uses-sdk
 INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\Kavishka\Desktop\Elephant Project\app\src\main\AndroidManifest.xml
@@ -339,6 +359,8 @@ MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.g
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:20:5-44
 MERGED from [com.google.firebase:firebase-analytics:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\20c59101f30521396518756e08d137c2\transformed\firebase-analytics-23.2.0\AndroidManifest.xml:5:5-44
 MERGED from [com.google.firebase:firebase-analytics:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\20c59101f30521396518756e08d137c2\transformed\firebase-analytics-23.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:6:5-44
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\c0e9c935a50be6a20ed79480aedd6a03\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\c0e9c935a50be6a20ed79480aedd6a03\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\403f69626574abc1c2b18034683971d9\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
@@ -377,26 +399,22 @@ MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishk
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:5:5-44
 MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
 MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
-MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
 MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3b195e4bf26deee93731f242640952df\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
 MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3b195e4bf26deee93731f242640952df\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\f8e63636d59bba6f8ee94832b61c157a\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\f8e63636d59bba6f8ee94832b61c157a\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\187139742d716a3b33991efecb142f58\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bbbf6cce0e0e15e8044b8feedeaed7c2\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bbbf6cce0e0e15e8044b8feedeaed7c2\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\755e44a1dc123e0f59228db6d7d8f082\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\48470788d4132525070c8d5b31cc3e53\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:5:5-44
 MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\48470788d4132525070c8d5b31cc3e53\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:5:5-44
 MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\92e816dd42422065e4c14d50b5636100\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:20:5-44
@@ -411,6 +429,8 @@ MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Ka
 MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1a61bfecb75ccaaf71cce4ec491ddb6a\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
 MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\766317a4830be45ea8497b1bfcc8fa02\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\766317a4830be45ea8497b1bfcc8fa02\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\56eb13f4794226323b478f3d7f5608aa\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
 MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\e0bdc795cada470e021b1c47e25fecdb\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\e0bdc795cada470e021b1c47e25fecdb\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.loader:loader:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1b8e9fef5228a560915a932bfa412133\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
@@ -435,12 +455,16 @@ MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\K
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4acd425fbd9ff107321f82684e957317\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
 MERGED from [com.google.firebase:firebase-installations-interop:17.3.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\8b82c4a6ecb801e706d2ba21d36d5be4\transformed\firebase-installations-interop-17.3.0\AndroidManifest.xml:17:5-44
 MERGED from [com.google.firebase:firebase-installations-interop:17.3.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\8b82c4a6ecb801e706d2ba21d36d5be4\transformed\firebase-installations-interop-17.3.0\AndroidManifest.xml:17:5-44
-MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bbbf6cce0e0e15e8044b8feedeaed7c2\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bbbf6cce0e0e15e8044b8feedeaed7c2\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
-MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
 MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\962bb3375c45a80856b20b09ef103685\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:4:5-43
 MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\962bb3375c45a80856b20b09ef103685\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5da4db876ecef24b466766bb647953d8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\5a1fdafdd9cd014c646b33f3c76607ca\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3bd717c1d070ddfad9df423bdc8ea987\transformed\play-services-measurement-base-23.2.0\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0b39123de7aa99a35dc8badcc175cc14\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
 MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0b39123de7aa99a35dc8badcc175cc14\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\b8817dabf0df8235263cfef1b55a10fa\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
@@ -477,6 +501,8 @@ MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\Kavishk
 MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d8f144a68fd7679e6452b7e10ac87db0\transformed\firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
 MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\ed54d8e3000c9fd2a2e867d3e4f11c66\transformed\transport-runtime-3.1.9\AndroidManifest.xml:18:5-20:41
 MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\ed54d8e3000c9fd2a2e867d3e4f11c66\transformed\transport-runtime-3.1.9\AndroidManifest.xml:18:5-20:41
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1c4596a62800f718932118b867634018\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\1c4596a62800f718932118b867634018\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
 MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\203e79cacbf704ce8a54597dc28b6b74\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
 MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\203e79cacbf704ce8a54597dc28b6b74\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
 MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\62db09f35f57d2e00fce5a2772fa8214\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
@@ -507,6 +533,8 @@ MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Kavishk
 MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bc81b6c204c630d768cb1836c7ec45e8\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3ddf395a874315c5f118c643ec91f0e0\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\3ddf395a874315c5f118c643ec91f0e0\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a402ce8a1d853439d2cdcda2d12798b8\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a402ce8a1d853439d2cdcda2d12798b8\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\914e2ae7fa07db2c6dcc10f2d08b739c\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
 MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\914e2ae7fa07db2c6dcc10f2d08b739c\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
 	tools:overrideLibrary
@@ -567,6 +595,8 @@ service#com.google.firebase.components.ComponentDiscoveryService
 ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\4226d1dd2e48f7b5609e116efab2fe5c\transformed\firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:54:9-63:19
 MERGED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:14:9-23:19
 MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\14d6164ca37fab4c51c1cfd3f2322e89\transformed\play-services-measurement-api-23.2.0\AndroidManifest.xml:30:9-36:19
 MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\14d6164ca37fab4c51c1cfd3f2322e89\transformed\play-services-measurement-api-23.2.0\AndroidManifest.xml:30:9-36:19
 MERGED from [com.google.firebase:firebase-installations:19.1.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0c1ac05e2d34fdf777db27b386911517\transformed\firebase-installations-19.1.0\AndroidManifest.xml:12:9-21:19
@@ -595,10 +625,10 @@ MERGED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\K
 MERGED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\fe2b119fe6aa33eb700d6b5ecc39009e\transformed\play-services-measurement-23.2.0\AndroidManifest.xml:25:5-68
 MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\14d6164ca37fab4c51c1cfd3f2322e89\transformed\play-services-measurement-api-23.2.0\AndroidManifest.xml:24:5-68
 MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\14d6164ca37fab4c51c1cfd3f2322e89\transformed\play-services-measurement-api-23.2.0\AndroidManifest.xml:24:5-68
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:9:5-68
-MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:9:5-68
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:25:5-68
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\7917653b2fa2952636d61438214e00dd\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:9:5-68
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:25:5-68
 MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\71562455383437d1d3b46beea62dec7c\transformed\play-services-measurement-sdk-api-23.2.0\AndroidManifest.xml:25:5-68
 	android:name
@@ -649,6 +679,18 @@ ADDED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gr
 		ADDED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:62:17-82
 	android:name
 		ADDED from [com.google.firebase:firebase-messaging:25.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bca158284ef78f4b9e67465576e85e2a\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:61:17-119
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\d6ce948cd69465fcabf85bdadaf47cd4\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:21:17-111
 uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
 ADDED from [com.google.android.gms:play-services-measurement:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\fe2b119fe6aa33eb700d6b5ecc39009e\transformed\play-services-measurement-23.2.0\AndroidManifest.xml:26:5-110
 MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\42c64dd83880e29d6d0442290a9c3cd3\transformed\play-services-measurement-impl-23.2.0\AndroidManifest.xml:26:5-110
@@ -793,6 +835,14 @@ ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradl
 		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
 	android:name
 		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30a057613e462e52f69198fc4acd5e27\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\2a4d83a8f5086a80389256cd2d648e55\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:19-85
 uses-library#android.ext.adservices
 ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\92e816dd42422065e4c14d50b5636100\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:23:9-25:40
 	android:required
@@ -827,14 +877,6 @@ ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Kavishka\.gradl
 		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a4a8861eb12bfa691ac37433f4e3d0b3\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
 	android:name
 		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\a4a8861eb12bfa691ac37433f4e3d0b3\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
-activity#com.google.android.gms.common.api.GoogleApiActivity
-ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
-	android:exported
-		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
-	android:theme
-		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
-	android:name
-		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\30f29fee95b3b0676e6a0807559acf67\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
 meta-data#com.google.android.gms.version
 ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\0b39123de7aa99a35dc8badcc175cc14\transformed\play-services-basement-18.9.0\AndroidManifest.xml:21:9-23:69
 	android:value

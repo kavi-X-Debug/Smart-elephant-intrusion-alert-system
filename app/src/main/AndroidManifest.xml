@@ -69,6 +69,15 @@
             android:screenOrientation="portrait" />
 
         <!-- ============================================================ -->
+        <!-- HeatmapActivity — real-time farm intrusion heatmap with      -->
+        <!-- 14 boundary sensor cells color-coded by severity level       -->
+        <!-- ============================================================ -->
+        <activity
+            android:name=".HeatmapActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ============================================================ -->
         <!-- MyFirebaseMessagingService — handles incoming FCM push       -->
         <!-- notifications when backend detects HIGH severity intrusion   -->
         <!-- events. Works even when the app is closed/backgrounded.     -->

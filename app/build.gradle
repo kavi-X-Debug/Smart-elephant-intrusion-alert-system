@@ -47,6 +47,9 @@ dependencies {
     // Firebase Analytics — required by Firebase setup
     implementation 'com.google.firebase:firebase-analytics'
 
+    // Firebase Firestore — real-time database for elephant location tracking
+    implementation 'com.google.firebase:firebase-firestore'
+
     // Retrofit2 — HTTP client for communicating with the Spring Boot backend REST API
     implementation 'com.squareup.retrofit2:retrofit:2.9.0'
 

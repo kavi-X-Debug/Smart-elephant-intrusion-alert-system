@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FILE: app/src/main/res/layout/dialog_sensor_detail.xml -->
+<!-- Popup dialog showing sensor details — supports LIVE and HISTORY mode content -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#0F2040"
+    android:padding="24dp">
+
+    <!-- Sensor title with colored severity dot -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+        <View
+            android:id="@+id/dialog_severity_dot"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:background="@drawable/status_dot" />
+        <TextView
+            android:id="@+id/dialog_sensor_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sensor 1 — Zone-1"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <!-- Time window label — visible in HISTORY mode only -->
+    <TextView
+        android:id="@+id/dialog_time_window"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apr 20 · 14:00 – 15:00"
+        android:textColor="#80FFFFFF"
+        android:textSize="13sp"
+        android:visibility="gone"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1A3A5C"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Severity row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Severity" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/dialog_severity_value" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Amplitude row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Amplitude" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/dialog_amplitude_value" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Timestamp / Event count row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:id="@+id/dialog_timestamp_label" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Detected at" android:textColor="#80FFFFFF" android:textSize="14sp" />
+        <TextView android:id="@+id/dialog_timestamp_value" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Outcome row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="16dp">
+        <TextView android:id="@+id/dialog_outcome_label" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Outcome" android:textColor="#80FFFFFF" android:textSize="14sp" />
+        <TextView android:id="@+id/dialog_outcome_value" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Close button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/dialog_btn_close"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Close"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#1B5E20"
+        app:cornerRadius="8dp" />
+</LinearLayout>

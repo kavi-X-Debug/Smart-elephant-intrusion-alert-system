@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FILE: app/src/main/res/layout/dialog_elephant_detail.xml -->
+<!-- Elephant detection detail popup — shows full Firestore data with action buttons -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#0F2040"
+    android:padding="24dp">
+
+    <!-- Title with elephant emoji -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🐘 Elephant Detected!"
+        android:textColor="#FF4444"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Divider -->
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#1A3A5C" android:layout_marginBottom="14dp" />
+
+    <!-- Sensor row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Sensor" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_sensor" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="S7" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Zone row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Zone" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_zone" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Zone-7" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Boundary row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Boundary" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_boundary" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="RIGHT side" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Severity row with colored badge -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp"
+        android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Severity" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_severity" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="🔴 HIGH" android:textColor="#FF4444"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Amplitude row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Amplitude" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_amplitude" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="8.3" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Elephant count row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Elephants" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_count" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="2 detected" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Confidence row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Confidence" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_confidence" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="92%" android:textColor="#FFFFFF"
+            android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Time row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Time" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_time" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Today 14:32" android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Outcome row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="16dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Outcome" android:textColor="#80FFFFFF"
+            android:textSize="14sp" />
+        <TextView android:id="@+id/elephant_dialog_outcome" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Under observation"
+            android:textColor="#FFFFFF" android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#1A3A5C" android:layout_marginBottom="16dp" />
+
+    <!-- Action buttons row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_false_alarm"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="False Alarm"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            app:backgroundTint="#FF8800"
+            app:cornerRadius="8dp"
+            android:layout_marginEnd="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_resolved"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="Resolved ✓"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            app:backgroundTint="#1B5E20"
+            app:cornerRadius="8dp"
+            android:layout_marginStart="6dp" />
+    </LinearLayout>
+</LinearLayout>

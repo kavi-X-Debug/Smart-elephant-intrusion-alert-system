@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FILE: app/src/main/res/layout/activity_heatmap.xml -->
+<!-- Smart Elephant Intrusion Alert and Prediction System -->
+<!-- Heatmap screen with LIVE/HISTORY mode toggle, farm grid, and legend -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A1628"
+    tools:context=".HeatmapActivity">
+
+    <!-- ================================================================== -->
+    <!-- Material Toolbar                                                    -->
+    <!-- ================================================================== -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar_heatmap"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1B5E20"
+        android:elevation="4dp"
+        app:titleTextColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ================================================================== -->
+    <!-- MODE TOGGLE TABS — LIVE / HISTORY                                   -->
+    <!-- ================================================================== -->
+    <LinearLayout
+        android:id="@+id/layout_mode_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:orientation="horizontal"
+        android:background="#0D1F38"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_heatmap">
+
+        <TextView
+            android:id="@+id/tab_live"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="🟢  LIVE"
+            android:textColor="#4CAF50"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/sensor_cell_bg"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/tab_history"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="📜  HISTORY"
+            android:textColor="#80FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/sensor_cell_bg"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <!-- ================================================================== -->
+    <!-- LIVE STATUS BAR — shown only in LIVE mode                           -->
+    <!-- ================================================================== -->
+    <LinearLayout
+        android:id="@+id/layout_live_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:background="#081828"
+        android:visibility="visible"
+        app:layout_constraintTop_toBottomOf="@id/layout_mode_tabs">
+
+        <View
+            android:id="@+id/view_live_dot"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="@drawable/status_dot" />
+
+        <TextView
+            android:id="@+id/tv_live_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LIVE"
+            android:textColor="#4CAF50"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:layout_marginStart="6dp" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tv_heatmap_last_updated"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Last updated: --:--:--"
+            android:textColor="#80FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- ================================================================== -->
+    <!-- HISTORY NAVIGATION BAR — shown only in HISTORY mode                 -->
+    <!-- ================================================================== -->
+    <LinearLayout
+        android:id="@+id/layout_history_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:background="#081828"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/layout_mode_tabs">
+
+        <!-- Prev / Time Label / Next row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/btn_prev_hour"
+                android:layout_width="40dp"
+                android:layout_height="36dp"
+                android:text="◀"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:background="?attr/selectableItemBackgroundBorderless" />
+
+            <TextView
+                android:id="@+id/tv_time_window_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Apr 20 · 14:00 – 15:00"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textAlignment="center" />
+
+            <TextView
+                android:id="@+id/btn_next_hour"
+                android:layout_width="40dp"
+                android:layout_height="36dp"
+                android:text="▶"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:background="?attr/selectableItemBackgroundBorderless" />
+        </LinearLayout>
+
+        <!-- SeekBar (0-71 positions = 72 one-hour slots over 3 days) -->
+        <SeekBar
+            android:id="@+id/seekbar_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="71"
+            android:progress="71"
+            android:progressTint="#4CAF50"
+            android:thumbTint="#4CAF50"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <!-- ================================================================== -->
+    <!-- MAIN CONTENT — Grid + Legend                                        -->
+    <!-- ================================================================== -->
+    <ScrollView
+        android:id="@+id/scroll_heatmap"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/layout_live_status"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <!-- ====================================================== -->
+            <!-- FARM GRID wrapped in overlay container for 🐘 icons     -->
+            <!-- ====================================================== -->
+            <FrameLayout
+                android:id="@+id/elephant_overlay_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <GridLayout
+                    android:id="@+id/grid_farm"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="4"
+                    android:rowCount="6"
+                    android:useDefaultMargins="false"
+                    android:alignmentMode="alignBounds"
+                    android:background="#05FFFFFF"
+                    android:padding="4dp">
+
+                    <!-- ============== ROW 0: TOP BOUNDARY ============== -->
+                    <FrameLayout android:id="@+id/cell_s1" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="0" android:layout_column="0"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s1" style="@style/SensorLabelStyle" android:text="S1" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s2" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="0" android:layout_column="1"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s2" style="@style/SensorLabelStyle" android:text="S2" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s3" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="0" android:layout_column="2"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s3" style="@style/SensorLabelStyle" android:text="S3" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s4" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="0" android:layout_column="3"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s4" style="@style/SensorLabelStyle" android:text="S4" />
+                    </FrameLayout>
+
+                    <!-- ============== ROW 1: S14 [farm] [farm] S5 ============== -->
+                    <FrameLayout android:id="@+id/cell_s14" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="68dp"
+                        android:layout_columnWeight="1" android:layout_row="1" android:layout_column="0"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s14" style="@style/SensorLabelStyle" android:text="S14" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_farm_center"
+                        android:layout_width="0dp" android:layout_height="0dp"
+                        android:layout_columnWeight="1" android:layout_row="1" android:layout_column="1"
+                        android:layout_columnSpan="2" android:layout_rowSpan="3"
+                        android:layout_margin="3dp" android:background="@drawable/farm_center_bg"
+                        android:layout_gravity="fill">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_gravity="center" android:text="🌾\nCultivation\nArea"
+                            android:textColor="#4CAF50" android:textSize="13sp" android:textStyle="bold"
+                            android:textAlignment="center" android:lineSpacingExtra="2dp" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s5" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="68dp"
+                        android:layout_columnWeight="1" android:layout_row="1" android:layout_column="3"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s5" style="@style/SensorLabelStyle" android:text="S5" />
+                    </FrameLayout>
+
+                    <!-- ============== ROW 2: S13 [farm] [farm] S6 ============== -->
+                    <FrameLayout android:id="@+id/cell_s13" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="68dp"
+                        android:layout_columnWeight="1" android:layout_row="2" android:layout_column="0"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s13" style="@style/SensorLabelStyle" android:text="S13" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s6" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="68dp"
+                        android:layout_columnWeight="1" android:layout_row="2" android:layout_column="3"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s6" style="@style/SensorLabelStyle" android:text="S6" />
+                    </FrameLayout>
+
+                    <!-- ============== ROW 3: S12 [farm] [farm] S7 ============== -->
+                    <FrameLayout android:id="@+id/cell_s12" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="68dp"
+                        android:layout_columnWeight="1" android:layout_row="3" android:layout_column="0"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s12" style="@style/SensorLabelStyle" android:text="S12" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s7" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="68dp"
+                        android:layout_columnWeight="1" android:layout_row="3" android:layout_column="3"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s7" style="@style/SensorLabelStyle" android:text="S7" />
+                    </FrameLayout>
+
+                    <!-- ============== ROW 4: BOTTOM BOUNDARY ============== -->
+                    <FrameLayout android:id="@+id/cell_s11" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="4" android:layout_column="0"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s11" style="@style/SensorLabelStyle" android:text="S11" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s10" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="4" android:layout_column="1"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s10" style="@style/SensorLabelStyle" android:text="S10" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s9" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="4" android:layout_column="2"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s9" style="@style/SensorLabelStyle" android:text="S9" />
+                    </FrameLayout>
+                    <FrameLayout android:id="@+id/cell_s8" style="@style/SensorCellStyle"
+                        android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_columnWeight="1" android:layout_row="4" android:layout_column="3"
+                        android:layout_margin="3dp">
+                        <TextView android:id="@+id/tv_s8" style="@style/SensorLabelStyle" android:text="S8" />
+                    </FrameLayout>
+                </GridLayout>
+
+                <!-- Elephant icons will be added dynamically here in Java code -->
+
+            </FrameLayout>
+
+            <!-- ====================================================== -->
+            <!-- LEGEND BAR                                              -->
+            <!-- ====================================================== -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="#0F2040"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="4dp"
+                app:strokeColor="#1A3A5C"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Legend" android:textColor="#B0FFFFFF" android:textSize="12sp"
+                        android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="6dp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical">
+                        <View android:layout_width="14dp" android:layout_height="14dp" android:background="#FF4444" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text=" HIGH" android:textColor="#FF4444"
+                            android:textSize="11sp" android:textStyle="bold" />
+                        <View android:layout_width="14dp" android:layout_height="14dp" android:background="#FF8800" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text=" MED" android:textColor="#FF8800"
+                            android:textSize="11sp" android:textStyle="bold" />
+                        <View android:layout_width="14dp" android:layout_height="14dp" android:background="#FFD700" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text=" LOW" android:textColor="#FFD700"
+                            android:textSize="11sp" android:textStyle="bold" />
+                        <View android:layout_width="14dp" android:layout_height="14dp" android:background="#1A3A1A" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text=" SAFE" android:textColor="#4CAF50"
+                            android:textSize="11sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="3dp">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="Very close" android:textColor="#60FFFFFF"
+                            android:textSize="9sp" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="Approaching" android:textColor="#60FFFFFF"
+                            android:textSize="9sp" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="Distant" android:textColor="#60FFFFFF"
+                            android:textSize="9sp" />
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="No activity" android:textColor="#60FFFFFF"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- ================================================================== -->
+    <!-- Loading overlay for history mode                                     -->
+    <!-- ================================================================== -->
+    <FrameLayout
+        android:id="@+id/heatmap_loading_overlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#990A1628"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintTop_toBottomOf="@id/layout_mode_tabs"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        <ProgressBar android:layout_width="40dp" android:layout_height="40dp"
+            android:layout_gravity="center" android:indeterminateTint="#4CAF50" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

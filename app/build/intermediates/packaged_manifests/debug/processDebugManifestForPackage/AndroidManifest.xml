@@ -92,6 +92,15 @@
             android:screenOrientation="portrait" />
 
         <!-- ============================================================ -->
+        <!-- HeatmapActivity — real-time farm intrusion heatmap with -->
+        <!-- 14 boundary sensor cells color-coded by severity level -->
+        <!-- ============================================================ -->
+        <activity
+            android:name="com.elephantalert.app.HeatmapActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ============================================================ -->
         <!-- MyFirebaseMessagingService — handles incoming FCM push -->
         <!-- notifications when backend detects HIGH severity intrusion -->
         <!-- events. Works even when the app is closed/backgrounded. -->
@@ -167,6 +176,12 @@
                 android:value="com.google.firebase.components.ComponentRegistrar" />
             <meta-data
                 android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
                 android:value="com.google.firebase.components.ComponentRegistrar" />
             <meta-data
                 android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
@@ -264,6 +279,11 @@
             android:exported="false"
             android:initOrder="100" />
 
+        <activity
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
         <uses-library
             android:name="android.ext.adservices"
             android:required="false" />
@@ -282,11 +302,6 @@
                 android:name="androidx.profileinstaller.ProfileInstallerInitializer"
                 android:value="androidx.startup" />
         </provider>
-
-        <activity
-            android:name="com.google.android.gms.common.api.GoogleApiActivity"
-            android:exported="false"
-            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
 
         <meta-data
             android:name="com.google.android.gms.version"

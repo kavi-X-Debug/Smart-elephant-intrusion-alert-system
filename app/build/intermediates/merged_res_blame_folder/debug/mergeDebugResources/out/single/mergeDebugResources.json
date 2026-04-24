@@ -1,75 +1,95 @@
 [
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\layout_activity_login.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\layout\\activity_login.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_farm_center_bg.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/farm_center_bg.xml"
     },
     {
         "merged": "com.elephantalert.app-debug-49:/mipmap-anydpi-v26_ic_launcher.xml.flat",
         "source": "com.elephantalert.app-main-51:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_verified_badge_bg.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\verified_badge_bg.xml"
-    },
-    {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\layout_item_alert.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\layout\\item_alert.xml"
-    },
-    {
         "merged": "com.elephantalert.app-debug-49:/drawable_ic_launcher_round.xml.flat",
         "source": "com.elephantalert.app-main-51:/drawable/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\menu_bottom_nav_menu.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\menu\\bottom_nav_menu.xml"
-    },
-    {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_avatar_ring.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\avatar_ring.xml"
+        "merged": "com.elephantalert.app-debug-49:/layout_dialog_elephant_detail.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/dialog_elephant_detail.xml"
     },
     {
         "merged": "com.elephantalert.app-debug-49:/drawable_ic_launcher.xml.flat",
         "source": "com.elephantalert.app-main-51:/drawable/ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_ic_notification.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\ic_notification.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_spinner_bg.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/spinner_bg.xml"
     },
     {
         "merged": "com.elephantalert.app-debug-49:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
         "source": "com.elephantalert.app-main-51:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_login_gradient_bg.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\login_gradient_bg.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_status_dot.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/status_dot.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_status_dot.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\status_dot.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_avatar_ring.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/avatar_ring.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_spinner_bg.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\spinner_bg.xml"
+        "merged": "com.elephantalert.app-debug-49:/layout_activity_profile.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/activity_profile.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\layout_activity_profile.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\layout\\activity_profile.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_false_alarm_badge_bg.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/false_alarm_badge_bg.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\layout_activity_alert_list.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\layout\\activity_alert_list.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_login_gradient_bg.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/login_gradient_bg.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\drawable_false_alarm_badge_bg.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\drawable\\false_alarm_badge_bg.xml"
+        "merged": "com.elephantalert.app-debug-49:/color_bottom_nav_color.xml.flat",
+        "source": "com.elephantalert.app-main-51:/color/bottom_nav_color.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\color_bottom_nav_color.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\color\\bottom_nav_color.xml"
+        "merged": "com.elephantalert.app-debug-49:/drawable_ic_notification.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/ic_notification.xml"
     },
     {
-        "merged": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-debug-49:\\layout_activity_dashboard.xml.flat",
-        "source": "C:\\Users\\Kavishka\\.gradle\\daemon\\9.0.0\\com.elephantalert.app-main-51:\\layout\\activity_dashboard.xml"
+        "merged": "com.elephantalert.app-debug-49:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.elephantalert.app-main-51:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/layout_activity_dashboard.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/drawable_sensor_cell_bg.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/sensor_cell_bg.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/layout_activity_alert_list.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/activity_alert_list.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/layout_activity_login.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/drawable_verified_badge_bg.xml.flat",
+        "source": "com.elephantalert.app-main-51:/drawable/verified_badge_bg.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/layout_item_alert.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/item_alert.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/layout_dialog_sensor_detail.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/dialog_sensor_detail.xml"
+    },
+    {
+        "merged": "com.elephantalert.app-debug-49:/layout_activity_heatmap.xml.flat",
+        "source": "com.elephantalert.app-main-51:/layout/activity_heatmap.xml"
     },
     {
         "merged": "com.elephantalert.app-debug-49:/drawable_ic_launcher_foreground.xml.flat",

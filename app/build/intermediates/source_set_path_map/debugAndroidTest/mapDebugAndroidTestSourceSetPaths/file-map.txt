@@ -1,0 +1,6 @@
+com.elephantalert.app.test.app-annotation-experimental-1.3.0-0 C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\bc81b6c204c630d768cb1836c7ec45e8\transformed\annotation-experimental-1.3.0\res
+com.elephantalert.app.test.app-core-1.5.0-1 C:\Users\Kavishka\.gradle\caches\9.0.0\transforms\df66c3f068457e8a8cfbab7ae4b12ddf\transformed\core-1.5.0\res
+com.elephantalert.app.test.app-androidTest-2 C:\Users\Kavishka\Desktop\Elephant Project\app\build\generated\res\resValues\androidTest\debug
+com.elephantalert.app.test.app-mergeDebugAndroidTestResources-3 C:\Users\Kavishka\Desktop\Elephant Project\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.elephantalert.app.test.app-mergeDebugAndroidTestResources-4 C:\Users\Kavishka\Desktop\Elephant Project\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.elephantalert.app.test.app-debugAndroidTest-5 C:\Users\Kavishka\Desktop\Elephant Project\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

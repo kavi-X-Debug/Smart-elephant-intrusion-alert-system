@@ -213,6 +213,10 @@ public class DashboardActivity extends BaseActivity {
             if (itemId == R.id.nav_dashboard) {
                 // Already on Dashboard — do nothing
                 return true;
+            } else if (itemId == R.id.nav_heatmap) {
+                // Navigate to Heatmap screen
+                startActivity(new Intent(DashboardActivity.this, HeatmapActivity.class));
+                return true;
             } else if (itemId == R.id.nav_alerts) {
                 // Navigate to Alert History screen
                 startActivity(new Intent(DashboardActivity.this, AlertListActivity.class));
